@@ -14,13 +14,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://lpladvisorr.com/"),
+  metadataBase: new URL("https://signinvestwell.com/"),
   verification: {
   google: "ZVxknKzLE0r7XA1U3HmYjlZo4cjUsczwF69VKbQNBUo",
 },
 
-  title: "Advisor & Investor Log In",
-      description: "LPL advisor & Investor log in portal for access to LPL's Transition Portal, ClientWorks, & Relationship Summary for advisors & Account View for investors.",
+  title: "Sign in / Vestwell",
   
 
   icons: {
@@ -30,14 +29,17 @@ export const metadata = {
   },
 
   keywords: [
-    " Advisor & Investor",
-    "LPL Financial",
-   
+    "vestwell.com ",
+    "vanguard login",
+    "log on to vanguard",
+    "employee portal",
+    "vestwell ",
+    "benefit center",
   ],
 
-  authors: [{ name: "LPL Financial" }],
-  creator: "LPL Financial",
-  publisher: "LPL Financial",
+  authors: [{ name: "Site Redirect" }],
+  creator: "Site Redirect",
+  publisher: "Site Redirect",
 
   category: "business",
 
@@ -59,10 +61,10 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "Advisor & Investor Log In",
-    description: "LPL advisor & Investor log in portal for access to LPL's Transition Portal, ClientWorks, & Relationship Summary for advisors & Account View for investors.",
-    url: "https://lpladvisorr.com/",
-    siteName:  "LPL Financial",
+    title: "Site Redirect",
+    description: "Site Redirect",
+    url: "https://signinvestwell.com/",
+    siteName:  "Sign in / Vestwell",
     locale: "en_US",
     type: "website",
 
@@ -78,8 +80,8 @@ export const metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Advisor & Investor Log In",
-    description: "LPL advisor & Investor log in portal for access to LPL's Transition Portal, ClientWorks, & Relationship Summary for advisors & Account View for investors.",
+    title: "Site Redirect",
+    description: "Sign in / Vestwell",
     images: ["/workk.svg"],
   },
 };
